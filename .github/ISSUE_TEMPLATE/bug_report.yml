@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a problem in Flutter Math Toolkit
+labels: [bug]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Math quiz game
+        - Arithmetic practice screens
+        - BMI calculator
+        - Age calculator
+        - Unit converter
+        - Currency converter
+        - Onboarding / navigation
+        - Build / run / dependencies
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: For wrong math results, include the expression and the value shown.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. flutter pub get && flutter run
+        2. Open the BMI calculator
+        3. Enter 70 kg / 175 cm
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Flutter 3.x / Android 14 / iOS 17
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
